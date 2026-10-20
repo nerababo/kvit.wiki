@@ -5,7 +5,7 @@ Za usluge koje naplaćujete redovno: održavanje, zakup, pretplata, knjigovodstv
 ## Pokretanje
 
 1. Napravite i sačuvajte prvu fakturu za tog kupca.
-2. U **Arhivi** pored te fakture kliknite **Ponavljaj**.
+2. U **Arhivi** pored te fakture otvorite meni **⋯** i odaberite **Ponavljaj**.
 3. Odaberite:
    - **Ponavljanje:** svaki mjesec, svaka 3 mjeseca, svakih 6 mjeseci ili svake godine,
    - **Datum sljedeće fakture,**

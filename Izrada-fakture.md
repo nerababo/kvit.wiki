@@ -6,7 +6,7 @@ Faktura se pravi u kartici **Nova faktura**. Lijevo su vaši proizvodi i klijent
 
 | Šta želite | Kako |
 |---|---|
-| Dodati stavku | Prevucite proizvod na fakturu, na mjesto gdje ga želite. Plava linija pokazuje gdje će se pojaviti. Na mobitelu kliknite **+**. |
+| Dodati stavku | Prevucite proizvod na fakturu, na mjesto gdje ga želite. Plava linija pokazuje gdje će se pojaviti. Na mobitelu dugme **+** iznad fakture otvara listu; kliknite **+** pored proizvoda. |
 | Povećati količinu | Prevucite isti proizvod ponovo; količina se poveća za 1. Ili upišite količinu direktno. |
 | Promijeniti redoslijed | Uhvatite stavku za ručku **⋮⋮** lijevo od broja i prevucite je gore ili dolje. |
 | Ukloniti stavku | Kliknite **×** na kraju reda ili prevucite stavku nazad u lijevi panel. |
@@ -56,7 +56,8 @@ Na dnu fakture, sitnim slovima:
 
 | Dugme | Šta radi |
 |---|---|
-| **Dokument** | Bira vrstu: faktura, predračun, ponuda ili avansna faktura. Vidi [Vrste dokumenata](Vrste-dokumenata). |
+| Izbornik vrste | Bira vrstu: faktura, predračun, ponuda ili avansna faktura. Vidi [Vrste dokumenata](Vrste-dokumenata). |
+| **+ Stavke i kupci** | Samo na mobitelu: otvara listu proizvoda i klijenata. |
 | **Uredi izgled** | Logo, boja, slova i raspored. Vidi [Izgled dokumenata](Izgled-dokumenata). |
 | **Kolone** | Prikaz i sakrivanje kolona. |
 | **Nova** | Prazna faktura. |
@@ -65,4 +66,4 @@ Na dnu fakture, sitnim slovima:
 
 ## Izmjena sačuvanog dokumenta
 
-U **Arhivi** kliknite **Otvori**. Dokument se otvori u kartici Nova faktura; nakon izmjene kliknite **Sačuvaj u arhivu**. Za pogrešnu fakturu koja je već poslana kupcu koristite **storno**, ne brisanje.
+U **Arhivi** kliknite **Otvori** pored dokumenta. Dokument se otvori u kartici Nova faktura; nakon izmjene kliknite **Sačuvaj u arhivu**. Za pogrešnu fakturu koja je već poslana kupcu koristite **storno**, ne brisanje.

@@ -13,7 +13,7 @@ Ne. Podaci su samo u vašem pregledniku. Kvit nema server. Vidi [Podaci i sigurn
 Za prvo otvaranje treba internet. Podaci se čuvaju lokalno, ali stranica i slova se učitavaju s interneta.
 
 **Radi li na mobitelu?**
-Da. Na mobitelu se stavke i kupac dodaju dugmadima (**+** i **Odaberi**) umjesto prevlačenjem.
+Da. Kartice su na dnu ekrana, a dugme **+** iznad fakture otvara listu proizvoda i klijenata. Stavke i kupca dodajete dugmadima (**+** i **Odaberi**) umjesto prevlačenjem.
 
 **Je li Kvit povezan s fiskalnim sistemom?**
 Ne. Kvit ne fiskalizuje račune i trenutno nije povezan s platformom za e-fakture. Novi Zakon o fiskalizaciji u FBiH uvodi obaveznu e-fakturu za određene slučajeve; provjerite s računovođom šta važi za vas.

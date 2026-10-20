@@ -35,7 +35,7 @@ Primjer proizvode i klijente obrišite dugmetom **×** koje se pojavi kad pređe
 
 ## 4. Napravite prvu fakturu
 
-1. **Prevucite** uslugu iz lijeve liste na fakturu. Na mobitelu kliknite **+**.
+1. **Prevucite** uslugu iz lijeve liste na fakturu. Na mobitelu dugme **+** iznad fakture otvara listu usluga i klijenata; kliknite **+** pored usluge.
 2. **Prevucite** klijenta u polje **Kupac** ili kliknite **Odaberi**.
 3. Po potrebi promijenite količinu, cijenu ili rabat direktno na fakturi.
 4. Provjerite datum izdavanja i rok plaćanja.
