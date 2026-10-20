@@ -7,6 +7,7 @@
 - [Ponavljajuće fakture](Ponavljajuce-fakture)
 - [Masovno izdavanje](Masovno-izdavanje)
 - [Izgled dokumenata](Izgled-dokumenata)
+- [Ulazne fakture](Ulazne-fakture)
 - [Izvještaji i e-KIF](Izvjestaji-i-e-KIF)
 - [Podaci i kopija](Podaci-i-sigurnosna-kopija)
 - [Česta pitanja](Cesta-pitanja)

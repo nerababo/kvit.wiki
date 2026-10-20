@@ -12,7 +12,7 @@ U izvještaje ulaze fakture, avansne i storno fakture. Predračuni i ponude se n
 
 | Dio | Sadržaj |
 |---|---|
-| Ukupno | Fakturisano (sa PDV-om), osnovica, izlazni PDV, naplaćeno, otvoreno |
+| Ukupno | Fakturisano (sa PDV-om), osnovica, izlazni PDV, naplaćeno, otvoreno, odbitni ulazni PDV i **PDV za uplatu** (izlazni minus odbitni ulazni) |
 | Promet po mjesecima | Broj faktura, iznos, naplaćeno i otvoreno po mjesecu |
 | PDV po stopama | Osnovica i PDV za svaku stopu |
 | Najbolji kupci | Kupci po iznosu u periodu |
@@ -23,6 +23,7 @@ U izvještaje ulaze fakture, avansne i storno fakture. Predračuni i ponude se n
 **Preuzmi Excel** daje fajl `Kvit-izvjestaj-OD_DO.xlsx` s listovima:
 
 - **KIF:** knjiga izlaznih faktura,
+- **KUF:** knjiga ulaznih faktura (vidi [Ulazne fakture](Ulazne-fakture)),
 - **Promet po mjesecima,**
 - **PDV po stopama** (samo za obveznike PDV-a),
 - **Kupci,**
@@ -50,5 +51,7 @@ Kako Kvit popunjava datoteku:
 - Tip dokumenta: 01 za fakturu, 03 za avansnu fakturu.
 
 > **Prije prve predaje neka datoteku provjeri vaš računovođa.** Tehničko uputstvo UIO ne određuje izričito neke od gornjih slučajeva (iznos sa ili bez PDV-a, negativni iznosi, avansi), pa su korištena uobičajena rješenja.
+
+Datoteku **e-KUF** (e-Nabavke) pravi dugme pored, za ulazne fakture. Vidi [Ulazne fakture](Ulazne-fakture).
 
 Izvor: [UIO – Podnošenje knjigovodstvenih evidencija elektronskim putem, tehničko uputstvo](https://www.uino.gov.ba/portal/wp-content/uploads/8-E-PROPISI/1-ePDV/3-Tehnicko-uputstvo-Dostavljanje-podataka-iz-knjigovodstvenih-evidencija.pdf)

@@ -20,7 +20,8 @@ Kvit je besplatan program za fakture, predračune i ponude za firme i obrte u Bo
 | [Ponavljajuće fakture](Ponavljajuce-fakture) | Mjesečne, kvartalne i godišnje fakture |
 | [Masovno izdavanje](Masovno-izdavanje) | Više faktura odjednom iz Excela ili za više kupaca |
 | [Izgled dokumenata](Izgled-dokumenata) | Logo, boja, slova, predlošci i raspored blokova |
-| [Izvještaji i e-KIF](Izvjestaji-i-e-KIF) | Promet, PDV, dugovanja, Excel i e-KIF za UIO |
+| [Ulazne fakture](Ulazne-fakture) | KUF, ulazni PDV i e-KUF |
+| [Izvještaji i e-KIF](Izvjestaji-i-e-KIF) | Promet, PDV za uplatu, dugovanja, Excel, e-KIF i e-KUF |
 | [Podaci i sigurnosna kopija](Podaci-i-sigurnosna-kopija) | Gdje su podaci, kopija i prelazak na drugi računar |
 | [Česta pitanja](Cesta-pitanja) | Kratki odgovori na najčešća pitanja |
 | [Za programere](Za-programere) | Kako je Kvit napravljen, vlastita kopija i doprinos |
