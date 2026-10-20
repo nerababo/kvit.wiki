@@ -48,4 +48,4 @@ Logo može biti skriven; ostali blokovi su uvijek na fakturi.
 
 ## Kolone tabele
 
-Kolone stavki (redni broj, jedinica, količina, cijena, rabat, PDV %) uključujete i isključujete dugmetom **Kolone**. Vidi [[Izrada fakture|Izrada-fakture]].
+Kolone stavki (redni broj, jedinica, količina, cijena, rabat, PDV %) uključujete i isključujete dugmetom **Kolone**. Vidi [Izrada fakture](Izrada-fakture).

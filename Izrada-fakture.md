@@ -56,8 +56,8 @@ Na dnu fakture, sitnim slovima:
 
 | Dugme | Šta radi |
 |---|---|
-| **Dokument** | Bira vrstu: faktura, predračun, ponuda ili avansna faktura. Vidi [[Vrste dokumenata|Vrste-dokumenata]]. |
-| **Uredi izgled** | Logo, boja, slova i raspored. Vidi [[Izgled dokumenata|Izgled-dokumenata]]. |
+| **Dokument** | Bira vrstu: faktura, predračun, ponuda ili avansna faktura. Vidi [Vrste dokumenata](Vrste-dokumenata). |
+| **Uredi izgled** | Logo, boja, slova i raspored. Vidi [Izgled dokumenata](Izgled-dokumenata). |
 | **Kolone** | Prikaz i sakrivanje kolona. |
 | **Nova** | Prazna faktura. |
 | **PDF / Štampa** | PDF ili štampa (A4). |

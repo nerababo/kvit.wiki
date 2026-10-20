@@ -7,7 +7,7 @@ Da. Kvit je otvorenog koda (MIT licenca), nema pretplate, reklama ni ograničenj
 Ne. Otvorite stranicu i radite.
 
 **Vidi li iko moje fakture?**
-Ne. Podaci su samo u vašem pregledniku. Kvit nema server. Vidi [[Podaci i sigurnosna kopija|Podaci-i-sigurnosna-kopija]].
+Ne. Podaci su samo u vašem pregledniku. Kvit nema server. Vidi [Podaci i sigurnosna kopija](Podaci-i-sigurnosna-kopija).
 
 **Da li radi bez interneta?**
 Za prvo otvaranje treba internet. Podaci se čuvaju lokalno, ali stranica i slova se učitavaju s interneta.
@@ -25,7 +25,7 @@ Da. U kartici **Moja firma** isključite „Firma je u sistemu PDV-a“. PDV se 
 Kliknite **PDF / Štampa** i u dijalogu odaberite **Sačuvaj kao PDF**. Naziv fajla se sam popuni (vrsta, broj i kupac).
 
 **Pogriješio sam na fakturi koju sam već poslao. Šta sad?**
-Stornirajte je u Arhivi i napravite novu. Vidi [[Vrste dokumenata|Vrste-dokumenata]].
+Stornirajte je u Arhivi i napravite novu. Vidi [Vrste dokumenata](Vrste-dokumenata).
 
 **Kako početi numeraciju ispočetka u novoj godini?**
 Broj se piše kao `redni broj/godina`, a godina se uzima iz tekućeg datuma. Redni broj trenutno ne počinje automatski od 1 u novoj godini.

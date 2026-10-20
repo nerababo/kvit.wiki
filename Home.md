@@ -6,24 +6,24 @@ Kvit je besplatan program za fakture, predračune i ponude za firme i obrte u Bo
 
 ## Gdje početi
 
-1. [[Prvi koraci|Prvi-koraci]]: podaci firme, prva faktura i PDF za pet minuta.
-2. [[Izrada fakture|Izrada-fakture]]: stavke, kupac, kolone i napomena.
-3. [[Podaci i sigurnosna kopija|Podaci-i-sigurnosna-kopija]]: obavezno pročitajte, jer su podaci samo u vašem pregledniku.
+1. [Prvi koraci](Prvi-koraci): podaci firme, prva faktura i PDF za pet minuta.
+2. [Izrada fakture](Izrada-fakture): stavke, kupac, kolone i napomena.
+3. [Podaci i sigurnosna kopija](Podaci-i-sigurnosna-kopija): obavezno pročitajte, jer su podaci samo u vašem pregledniku.
 
 ## Sve stranice
 
 | Stranica | Šta ćete naći |
 |---|---|
-| [[Prvi koraci|Prvi-koraci]] | Prvo pokretanje, unos firme, prva faktura |
-| [[Izrada fakture|Izrada-fakture]] | Stavke prevlačenjem, kupac, kolone, uvoz stavki iz CSV-a |
-| [[Vrste dokumenata|Vrste-dokumenata]] | Faktura, predračun, ponuda, avansna, konačna i storno faktura |
-| [[Ponavljajuće fakture|Ponavljajuce-fakture]] | Mjesečne, kvartalne i godišnje fakture |
-| [[Masovno izdavanje|Masovno-izdavanje]] | Više faktura odjednom iz Excela ili za više kupaca |
-| [[Izgled dokumenata|Izgled-dokumenata]] | Logo, boja, slova, predlošci i raspored blokova |
-| [[Izvještaji i e-KIF|Izvjestaji-i-e-KIF]] | Promet, PDV, dugovanja, Excel i e-KIF za UIO |
-| [[Podaci i sigurnosna kopija|Podaci-i-sigurnosna-kopija]] | Gdje su podaci, kopija i prelazak na drugi računar |
-| [[Česta pitanja|Cesta-pitanja]] | Kratki odgovori na najčešća pitanja |
-| [[Za programere|Za-programere]] | Kako je Kvit napravljen, vlastita kopija i doprinos |
+| [Prvi koraci](Prvi-koraci) | Prvo pokretanje, unos firme, prva faktura |
+| [Izrada fakture](Izrada-fakture) | Stavke prevlačenjem, kupac, kolone, uvoz stavki iz CSV-a |
+| [Vrste dokumenata](Vrste-dokumenata) | Faktura, predračun, ponuda, avansna, konačna i storno faktura |
+| [Ponavljajuće fakture](Ponavljajuce-fakture) | Mjesečne, kvartalne i godišnje fakture |
+| [Masovno izdavanje](Masovno-izdavanje) | Više faktura odjednom iz Excela ili za više kupaca |
+| [Izgled dokumenata](Izgled-dokumenata) | Logo, boja, slova, predlošci i raspored blokova |
+| [Izvještaji i e-KIF](Izvjestaji-i-e-KIF) | Promet, PDV, dugovanja, Excel i e-KIF za UIO |
+| [Podaci i sigurnosna kopija](Podaci-i-sigurnosna-kopija) | Gdje su podaci, kopija i prelazak na drugi računar |
+| [Česta pitanja](Cesta-pitanja) | Kratki odgovori na najčešća pitanja |
+| [Za programere](Za-programere) | Kako je Kvit napravljen, vlastita kopija i doprinos |
 
 ## Važno
 

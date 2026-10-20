@@ -6,7 +6,7 @@ Otvorite https://nerababo.github.io/kvit/ u pregledniku (Chrome, Edge, Firefox i
 
 Kvit se otvara s **primjer podacima** (firma „Primjer d.o.o.“, tri klijenta i pet usluga) da odmah možete probati. Primjer podatke zamijenite svojim, kako je opisano ispod.
 
-> Savjet: Kvit koristite uvijek u istom pregledniku na istom računaru. Zašto, pročitajte u [[Podaci i sigurnosna kopija|Podaci-i-sigurnosna-kopija]].
+> Savjet: Kvit koristite uvijek u istom pregledniku na istom računaru. Zašto, pročitajte u [Podaci i sigurnosna kopija](Podaci-i-sigurnosna-kopija).
 
 ## 2. Unesite podatke svoje firme
 
@@ -51,6 +51,6 @@ U **Arhivi** označavate plaćene fakture klikom na status („Otvorena“ posta
 
 ## 6. Napravite sigurnosnu kopiju
 
-U kartici **Moja firma** kliknite **Preuzmi kopiju**. Fajl čuvajte na sigurnom mjestu (npr. Google Drive, OneDrive ili USB). Više u [[Podaci i sigurnosna kopija|Podaci-i-sigurnosna-kopija]].
+U kartici **Moja firma** kliknite **Preuzmi kopiju**. Fajl čuvajte na sigurnom mjestu (npr. Google Drive, OneDrive ili USB). Više u [Podaci i sigurnosna kopija](Podaci-i-sigurnosna-kopija).
 
-Sljedeće: [[Izrada fakture|Izrada-fakture]]
+Sljedeće: [Izrada fakture](Izrada-fakture)
