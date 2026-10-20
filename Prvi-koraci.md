@@ -20,6 +20,8 @@ Otvorite karticu **Moja firma** i upišite:
 - e-mail,
 - sjedište firme (entitet): Federacija BiH, Republika Srpska ili Brčko distrikt. Koristi se za e-KIF.
 
+Opcija **Numeracija počinje od 1 svake godine** je uključena: prva faktura u 2027. bit će 1/2027.
+
 Označite **Firma je u sistemu PDV-a** samo ako ste obveznik PDV-a. Ako niste, Kvit nigdje ne prikazuje PDV, a na fakturi piše „Nije u sistemu PDV-a.“
 
 Sve se čuva automatski, nema dugmeta „Sačuvaj“.

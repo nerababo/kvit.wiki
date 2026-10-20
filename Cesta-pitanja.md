@@ -27,8 +27,11 @@ Kliknite **PDF / Štampa** i u dijalogu odaberite **Sačuvaj kao PDF**. Naziv fa
 **Pogriješio sam na fakturi koju sam već poslao. Šta sad?**
 Stornirajte je u Arhivi i napravite novu. Vidi [Vrste dokumenata](Vrste-dokumenata).
 
-**Kako početi numeraciju ispočetka u novoj godini?**
-Broj se piše kao `redni broj/godina`, a godina se uzima iz tekućeg datuma. Redni broj trenutno ne počinje automatski od 1 u novoj godini.
+**Počinje li numeracija od 1 u novoj godini?**
+Da. Broj se piše kao `redni broj/godina` i svake godine kreće od 1 (1/2027, 2/2027…). Godina se uzima iz datuma dokumenta. Ako želite jedan neprekinut niz brojeva, isključite opciju „Numeracija počinje od 1 svake godine“ u kartici **Moja firma**.
+
+**Ima li tamna tema?**
+Ima. Okruglo dugme u zaglavlju mijenja temu: automatska (prema sistemu), svijetla ili tamna. Faktura i PDF uvijek ostaju bijeli.
 
 **Štampa izlazi odsječena ili bez margina.**
 Osvježite stranicu s **Ctrl+F5**. U dijalogu za štampu, pod „Više postavki“, margine postavite na **Zadano**.

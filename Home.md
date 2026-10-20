@@ -30,4 +30,4 @@ Kvit je besplatan program za fakture, predračune i ponude za firme i obrte u Bo
 - Kvit trenutno **nije povezan s fiskalnim sistemom** ni s platformom za e-fakture. Provjerite s računovođom šta važi za vašu djelatnost.
 - Kvit nije pravni ni računovodstveni savjet.
 
-Vodič kroz program možete pokrenuti bilo kada dugmetom **?** u zaglavlju Kvita.
+Vodič kroz program možete pokrenuti bilo kada dugmetom **?** u zaglavlju Kvita. Dugme s knjigom u zaglavlju otvara ovo uputstvo.
